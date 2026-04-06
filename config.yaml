@@ -1,0 +1,21 @@
+database:
+  postgres:
+    host: "postgres"
+    port: 5432
+    username: "postgres"
+    password: "postgres123"
+    name: "products_db"
+
+mongodb:
+  host: "mongodb"
+  port: 27017
+  database: "feedback_db"
+  username: ""
+  password: ""
+
+app:
+  host: "0.0.0.0"
+  port: 8000
+
+threading:
+  max_workers: 4
